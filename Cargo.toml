@@ -1,0 +1,24 @@
+[package]
+name = "tarkover"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# UI and HUD
+dioxus = { version = "0.5", features = ["desktop"] }
+tailwind-fuse = "0.3"
+
+# Database
+surrealdb = { version = "1.0", features = ["kv-rocksdb"] }
+
+# System / IO
+notify = "6.1"
+linemux = "0.3"
+regex = "1.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.35", features = ["full"] }
+winreg = "0.51" # Specifically for Windows path discovery
+
+[dev-dependencies]
+anyhow = "1.0"
