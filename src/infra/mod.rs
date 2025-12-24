@@ -3,4 +3,4 @@
 /// and SurrealDB persistence.
 pub mod db;
 pub mod watcher;
-pub mod registry;
+pub mod discovery;

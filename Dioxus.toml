@@ -1,0 +1,16 @@
+[application]
+name = "tarkover"
+default_platform = "desktop"
+
+[web.app]
+title = "Tarkover Intelligence"
+
+[web.resource]
+style = ["tailwind.css"]
+
+[web.resource.dev]
+style = ["tailwind.css"]
+
+[[bundle.resource]]
+src = "public"
+target = "public"

@@ -3,3 +3,4 @@
 /// math and log parsing logic can be tested in isolation.
 pub mod spatial;
 pub mod parser;
+pub mod mapping;

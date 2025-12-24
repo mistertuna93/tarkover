@@ -5,8 +5,8 @@ edition = "2021"
 
 [dependencies]
 # UI and HUD
-dioxus = { version = "0.5", features = ["desktop"] }
-tailwind-fuse = "0.3"
+dioxus = { version = "0.6", features = ["desktop"] }
+tailwind_fuse = "0.3"
 
 # Database
 surrealdb = { version = "1.0", features = ["kv-rocksdb"] }
@@ -15,10 +15,12 @@ surrealdb = { version = "1.0", features = ["kv-rocksdb"] }
 notify = "6.1"
 linemux = "0.3"
 regex = "1.10"
+chrono = { version = "0.4", features = ["serde"] }
+windows = { version = "0.52", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 tokio = { version = "1.35", features = ["full"] }
 winreg = "0.51" # Specifically for Windows path discovery
+anyhow = "1.0"
 
 [dev-dependencies]
-anyhow = "1.0"
